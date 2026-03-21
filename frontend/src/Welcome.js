@@ -1,12 +1,14 @@
 import React from "react"
+import {useNavigate} from "react-router-dom";
 
-function welcome() {
+function Welcome() {
+    const navigate = useNavigate();
     return(
         <div>
             <h1>Welcome to Role-Based Access Control System</h1>
 
-            <button>Proceed</button>
+            <button onClick={() => navigate("/role")}>Proceed</button>
         </div>
     );
 }
-export default welcome;
+export default Welcome;
